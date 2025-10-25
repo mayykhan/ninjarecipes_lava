@@ -1,0 +1,30 @@
+{
+    "recipes" : [
+        {
+            "id": "1",
+            "title": "Veggie Carbonara",
+            "image": "veggie_carbonara.jpg",
+            "time": 20,
+            "description": "A vegetation twist on the classic Italtian pasta dish with eggs, cheese, and vegetatian bacon.",
+            "vegan": false
+
+        },
+        {
+            "id": "2",
+            "title": "Spaghetti",
+            "image": "spaghetti.jpg",
+            "time": 20,
+            "description": "Pasta + Sauce = Spaghetti.",
+            "vegan": false
+        },
+        {
+            "id": "3",
+            "title": "Garlic Toast",
+            "image": "garlictoast.jpg",
+            "time": 20,
+            "description": "garlic + toast.",
+            "vegan": false
+        }
+
+    ]
+}
